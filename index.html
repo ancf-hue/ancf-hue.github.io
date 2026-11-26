@@ -4,15 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 <meta name="color-scheme" content="dark">
-<title>Anti-AI Shield | 219 офлайн-проектов, тренажёров и цифровой защиты</title>
+<title>Anti-AI Shield | 231 офлайн-проект: тренажёры, игры и цифровая защита</title>
 <meta name="description" content="Anti-AI Shield — каталог офлайн-проектов: тренажёры ЕГЭ, ГВЭ, тестирование иностранных граждан по русскому языку (1–11 классы), детские приложения, игры, инструменты, образование, цифровая безопасность и приватность без облаков.">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <link rel="canonical" href="https://ancf-hue.github.io/">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Anti-AI Shield">
-<meta property="og:title" content="Anti-AI Shield | 219 офлайн-проектов цифровой защиты">
-<meta property="og:description" content="219 офлайн-проектов: ЕГЭ/ГВЭ, РКИ, игры, инструменты, образование и цифровая защита без облаков.">
+<meta property="og:title" content="Anti-AI Shield | 231 офлайн-проект цифровой защиты">
+<meta property="og:description" content="231 офлайн-проект: ЕГЭ/ГВЭ, РКИ, игры, инструменты, образование и цифровая защита без облаков.">
 <meta property="og:url" content="https://ancf-hue.github.io/">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#070a0e">
@@ -20,22 +20,17 @@
 {"@context":"https://schema.org","@type":"WebSite","name":"Anti-AI Shield","url":"https://ancf-hue.github.io/","inLanguage":["ru","en"]}
 </script>
 <!--
-═══════════ ФИНАЛЬНАЯ СБОРКА v8 · 219 ПРОЕКТОВ · ГОТОВО К GITHUB PAGES ═══════════
-Исправлено перед публикацией:
-• КРИТИЧНО: в обработчике «Копия JS» был реальный перенос строки внутри строкового
-  литерала → SyntaxError → весь <script> не выполнялся (пустая витрина). Исправлено
-  на шаблонную строку — страница, поиск, чат, QR и менеджер полностью работают.
-• Данные приведены ровно к 219 уникальным проектам:
-  – удалён дубль «-anti-ai-curling» из блока «Образование»;
-  – возвращены 2 карточки, которые были в карте разделов, но отсутствовали в данных:
-    «Фоторедактор: наложение» (anti-aI-photo-editor-photo-on-photo, раздел Инструменты)
-    и «БПЛА Урок 2: Навигация» (anti-ai-qwen-uav-simulator-lesson-2, раздел Образование);
-  – «Главная каталога» (ancf-hue-main) добавлена в раздел Инструменты.
-• CATALOG_TARGET = 219 совпадает с реальным числом — счётчик покажет «219 / 219 ·
-  каталог укомплектован», аудит данных чистый (дубликатов и битых ссылок нет).
+═══════════ ФИНАЛЬНАЯ СБОРКА v9 · 231 ПРОЕКТ · ГОТОВО К GITHUB PAGES ═══════════
+Что нового в v9:
+• Добавлены 12 офлайн-тренажёров ЕГЭ-2027 в раздел «Экзамены»: химия, французский,
+физика, немецкий, китайский, испанский, информатика, математика (база+профиль),
+английский, русский, литература, история. Все — демоверсии ФИПИ, планы 25 дней.
+• Данные приведены ровно к 231 уникальному проекту (219 + 12), дубликатов нет.
+• CATALOG_TARGET = 231 совпадает с реальным числом — счётчик покажет «231 / 231 ·
+каталог укомплектован», аудит данных чистый (дубликатов и битых ссылок нет).
 • Все ссылки на ancf-hue.github.io; rutube.ru разрешён и присутствует (канал «Волшебство»).
 • Менеджер каталога, поиск «/», избранное с undo, чат-ассистент, RU/EN, офлайн-QR,
-  оригинальный favicon.ico — сохранены. Один файл, без внешних зависимостей.
+оригинальный favicon.ico — сохранены. Один файл, без внешних зависимостей.
 -->
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -326,7 +321,7 @@ footer{position:relative;z-index:2;text-align:center;padding:2.2rem;font-size:.8
 <button class="search-clear" id="searchClear" type="button" aria-label="Очистить поиск">×</button>
 </div>
 <div class="net-pill" id="netPill"><span class="net-dot"></span><span id="netText">офлайн</span></div>
-<a class="top-manage" href="#manage" id="topManage" aria-label="Управление каталогом">🗂️<span class="tm-text" id="topManageCount">219/219</span></a>
+<a class="top-manage" href="#manage" id="topManage" aria-label="Управление каталогом">🗂️<span class="tm-text" id="topManageCount">231/231</span></a>
 <button class="lang-btn" id="langToggle" type="button" aria-label="Сменить язык / Switch language">
 <span id="langRu" class="active-lang">RU</span><span style="opacity:.5">/</span><span id="langEn">EN</span>
 </button>
@@ -483,7 +478,7 @@ footer{position:relative;z-index:2;text-align:center;padding:2.2rem;font-size:.8
 "use strict";
 const SITE_URL="https://ancf-hue.github.io/";
 const ALLOWED_ORIGINS=new Set(["https://ancf-hue.github.io","https://rutube.ru"]);
-const CATALOG_TARGET=219;
+const CATALOG_TARGET=231;
 const sections=[
 {id:"health",icon:"🩺",color:"#ff6b8b",titleRu:"Здоровье",titleEn:"Health",descRu:"Тренажёры зрения, слуха, памяти, стресс-менеджмент, психология.",descEn:"Vision, hearing, memory trainers, stress management, psychology.",keywords:["здоровье","зрение","слух","память","стресс","визометр","аудиометр","глаз","нарцис","зеркало","кожа","health","vision","hearing","memory","stress","visometer","audiometer","eye","narcissist","mirror","skin"]},
 {id:"music",icon:"🎵",color:"#a78bfa",titleRu:"Музыка",titleEn:"Music",descRu:"Скроллеры нот, метрономы, ритмические тренажёры.",descEn:"Sheet music scrollers, metronomes, rhythmic trainers.",keywords:["музыка","ритм","барабан","метроном","скроллер","рутуб","нот","music","rhythm","drum","metronome","scroller","rutube","notes"]},
@@ -495,10 +490,21 @@ const sections=[
 {id:"education",icon:"🎓",color:"#00f5a0",titleRu:"Образование",titleEn:"Education",descRu:"Академия ИИ, БПЛА, безопасность, бизнес, профессии, манифесты.",descEn:"AI Academy, UAV, security, business, professions, manifestos.",keywords:["образован","академ","бпла","дрон","безопасн","щит","бизнес","манифест","юрист","промпт","компаньон","челлендж","education","academy","uav","drone","security","shield","business","manifesto","lawyer","prompt","companion","challenge","cyber hacker"]},
 {id:"tools",icon:"🛠️",color:"#e879f9",titleRu:"Инструменты",titleEn:"Tools",descRu:"Конвертеры, редакторы, сканеры, измерительные приборы, утилиты.",descEn:"Converters, editors, scanners, meters, utilities.",keywords:["инструмент","конвертер","редактор","сканер","уровень","люксметр","навигатор","расстояние","пароль","смс","штрих","аккумулятор","видео","фото","pdf","cosmos","космос","авто","battery","пароли","наложение","оверлей","watermark","фото на фото","photo on photo","tools","converter","editor","scanner","level","luxmeter","navigator","distance","password","sms","barcode","battery","video","photo","overlay","auto","cosmos","glance","frame","cutter","df"]}
 ];
-
-/* ═══════════ 219 УНИКАЛЬНЫХ ПРОЕКТОВ ═══════════
-   Формат: [slug, icon, titleRu, titleEn, descRu, descEn, badge, isNew, URL, isRutube] */
+/* ═══════════ 231 УНИКАЛЬНЫЙ ПРОЕКТ ═══════════
+Формат: [slug, icon, titleRu, titleEn, descRu, descEn, badge, isNew, URL, isRutube] */
 const rawProjects=[
+["anti-ai-qwen-academy-chemistry-ege-2027","🧪","Химия ЕГЭ-2027","Chemistry EGE-2027","Бесплатный офлайн-тренажёр ЕГЭ-2027 по химии: 34 задания, 56 первичных баллов, 210 минут, демоверсия ФИПИ. Чек-лист, план на 25 дней и самопроверка части 2.","Free offline Chemistry EGE-2027 trainer: 34 tasks, 56 raw points, 210 minutes, FIPI demo. Checklist, 25-day plan and Part 2 self-check.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-academy-chemistry-ege-2027/"],
+["anti-ai-qwen-academy-french-ege-2027","🇫🇷","Французский ЕГЭ-2027","French EGE-2027","Бесплатный офлайн-тренажёр ЕГЭ-2027 по французскому языку: 38 письменных + 4 устных задания, 82 первичных балла, 190+17 минут, демо ФИПИ. Аудирование, Vrai/Faux, письмо, устная часть, чек-лист, план 25 дней.","Free offline French EGE-2027 trainer: 38 written + 4 oral tasks, 82 raw points, 190+17 minutes, FIPI demo. Listening, Vrai/Faux, writing, speaking, checklist, 25-day plan.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-academy-french-ege-2027/"],
+["anti-ai-qwen-academy-physics-ege-2027","⚛️","Физика ЕГЭ-2027","Physics EGE-2027","Бесплатный офлайн-тренажёр ЕГЭ-2027 по физике: 26 заданий, 45 первичных баллов, 235 минут, демоверсия ФИПИ. Без интернета, без регистрации, с таймером, чек-листом и планом на 25 дней.","Free offline Physics EGE-2027 trainer: 26 tasks, 45 raw points, 235 minutes, FIPI demo. No internet or registration, timer, checklist, 25-day plan.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-academy-physics-ege-2027/"],
+["anti-ai-qwen-academy-german-ege-2027","🇩🇪","Немецкий ЕГЭ-2027","German EGE-2027","Бесплатный офлайн-тренажёр ЕГЭ-2027 по немецкому языку: 38 письменных + 4 устных задания, 82 первичных балла, 190+17 минут, демо ФИПИ. Аудирование, Richtig/Falsch, письмо, устная часть, чек-лист, план 25 дней.","Free offline German EGE-2027 trainer: 38 written + 4 oral tasks, 82 raw points, 190+17 minutes, FIPI demo. Listening, Richtig/Falsch, writing, speaking, checklist, 25-day plan.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-academy-german-ege-2027/"],
+["anti-ai-qwen-academy-chinese-ege-2027","🇨🇳","Китайский ЕГЭ-2027","Chinese EGE-2027","Бесплатный офлайн-тренажёр ЕГЭ-2027 по китайскому языку: 29 письменных + 3 устных задания, 80 первичных баллов, 180 минут, демоверсия ФИПИ. Без интернета, без регистрации, с таймером и планом на 25 дней.","Free offline Chinese EGE-2027 trainer: 29 written + 3 oral tasks, 80 raw points, 180 minutes, FIPI demo. No internet or registration, timer, 25-day plan.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-academy-chinese-ege-2027/"],
+["anti-ai-qwen-academy-spanish-ege-2027","🇪🇸","Испанский ЕГЭ-2027","Spanish EGE-2027","Бесплатный офлайн-тренажёр ЕГЭ-2027 по испанскому языку: 38 письменных + 4 устных задания, 82 первичных балла, 190+17 минут, демо ФИПИ. RU/EN, таймер, аудирование, чек-лист, план 25 дней.","Free offline Spanish EGE-2027 trainer: 38 written + 4 oral tasks, 82 raw points, 190+17 minutes, FIPI demo. RU/EN, timer, listening, checklist, 25-day plan.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-academy-spanish-ege-2027/"],
+["anti-ai-qwen-informatics-ege-2027","💻","Информатика ЕГЭ-2027","Computer Science EGE-2027","Бесплатный офлайн-тренажёр ЕГЭ-2027 по информатике: 27 заданий, 29 первичных баллов, файлы к заданиям 17/23/26/27, таймер, чек-лист. Anti-AI Qwen Academy.","Free offline Computer Science EGE-2027 trainer: 27 tasks, 29 raw points, files for tasks 17/23/26/27, timer, checklist. Anti-AI Qwen Academy.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-informatics-ege-2027/"],
+["anti-ai-qwen-academy-math-ege-2027","📐","Математика ЕГЭ-2027","Math EGE-2027","Бесплатный офлайн-тренажёр ЕГЭ-2027 по математике: базовый (21 задание, 180 мин) и профильный (20 заданий, 235 мин) уровни по демоверсии ФИПИ. Без интернета, без регистрации, с таймером и планом на 25 дней.","Free offline Math EGE-2027 trainer: basic (21 tasks, 180 min) and profile (20 tasks, 235 min) levels per FIPI demo. No internet or registration, timer, 25-day plan.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-academy-math-ege-2027/"],
+["anti-ai-qwen-academy-english-ege-2027","🇬🇧","Английский ЕГЭ-2027","English EGE-2027","Бесплатный офлайн-тренажёр ЕГЭ-2027 по английскому языку по демоверсии ФИПИ: 38 письменных + 4 устных задания, 82 первичных балла, 190 + 17 минут, RU/EN.","Free offline English EGE-2027 trainer per FIPI demo: 38 written + 4 oral tasks, 82 raw points, 190+17 minutes, RU/EN.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-academy-english-ege-2027/"],
+["anti-ai-qwen-academy-russian-ege-2027","🇷🇺","Русский ЕГЭ-2027","Russian EGE-2027","Бесплатный офлайн-тренажёр ЕГЭ-2027 по русскому языку: 27 заданий (26 тестов + сочинение), демо ФИПИ, критерии сочинения, чек-лист, план на 25 дней. RU/EN, таймер, автопроверка.","Free offline Russian EGE-2027 trainer: 27 tasks (26 test + essay), FIPI demo, essay criteria, checklist, 25-day plan. RU/EN, timer, auto-check.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-academy-russian-ege-2027/"],
+["anti-ai-qwen-academy-literature-ege-2027","📖","Литература ЕГЭ-2027","Literature EGE-2027","Бесплатный офлайн-тренажёр ЕГЭ-2027 по литературе: 11 заданий, 48 первичных баллов, 235 минут, демо ФИПИ. RU/EN интерфейс, таймер экзамена, чек-лист подготовки, 25-дневный план, автопроверка.","Free offline Literature EGE-2027 trainer: 11 tasks, 48 raw points, 235 minutes, FIPI demo. RU/EN, exam timer, checklist, 25-day plan, auto-check.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-academy-literature-ege-2027/"],
+["anti-ai-qwen-academy-history-ege-2027","🏛️","История ЕГЭ-2027","History EGE-2027","Бесплатный офлайн-тренажёр ЕГЭ-2027 по истории: 22 задания демо ФИПИ, автопроверка, 43 первичных балла, таймер 210 минут, чек-лист и план на 25 дней, RU/EN. Даты, личности, карта, культура, аргументация.","Free offline History EGE-2027 trainer: 22 FIPI demo tasks, auto-check, 43 raw points, 210-min timer, checklist and 25-day plan, RU/EN. Dates, figures, map, culture, argumentation.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-academy-history-ege-2027/"],
 ["anti-ai-qwen-academy-geography-ege-2027","🌍","География ЕГЭ-2027","Geography EGE-2027","29 заданий демо ФИПИ, автопроверка, 38 баллов, таймер 180 минут, чек-лист и план на 25 дней, RU/EN.","29 FIPI demo tasks, auto-check, 38 points, 180-min timer, checklist and 25-day plan, RU/EN.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-academy-geography-ege-2027/"],
 ["anti-ai-qwen-academy-biology-ege-2027","🧬","Биология ЕГЭ-2027","Biology EGE-2027","28 заданий демо ФИПИ, 57 баллов, таймер 235 минут, чек-лист и план на 25 дней, RU/EN.","28 FIPI demo tasks, 57 points, 235-min timer, checklist and 25-day plan, RU/EN.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-academy-biology-ege-2027/"],
 ["anti-ai-qwen-academy-citizenship-russian","🇷","Русский язык: гражданство РФ","Russian: RF Citizenship","Экзамен на гражданство РФ (КИМ ФИПИ 2026): 35 заданий, устная и письменная части, 4 варианта, RU/EN.","RF citizenship exam trainer (FIPI 2026): 35 tasks, oral + written, 4 variants, RU/EN.","🎓",true,"https://ancf-hue.github.io/anti-ai-qwen-academy-citizenship-russian/"],
@@ -719,7 +725,6 @@ const rawProjects=[
 ["anti-ai-qwen-uav-simulator-lesson-24","🕵️","БПЛА Урок 24: Шпион","UAV L24: Spy","Стелс-разведка: секретные документы, обход радаров.","Stealth recon: secret documents, radar evasion.","🚁",true,"https://ancf-hue.github.io/anti-ai-qwen-uav-simulator-lesson-24/"],
 ["anti-ai-shield","🛡️","Анти-ИИ Щит","Shield","Защита от телефонных мошенников: автоответчик, SOS-режим.","Protection from phone scammers: auto-answer, SOS mode.","🛡️",true,"https://ancf-hue.github.io/anti-ai-shield/"]
 ];
-
 /* ═══════════ КАРТА РАЗДЕЛОВ ═══════════ */
 const sectionSlugMap={
 health:["anti-ai-visometer","Anti-AI-Visometer-Kids","anti-ai-vision-check","anti-ai-eyes-gym","anti-ai-memory","anti-ai-hearing-test-memory-training-","anti-ai-hearing-test-fast","Anti-AI-Hearing-Test-slow-memory-training-","Anti-AI-Audiometer","anti-ai-stress","anti-ai-narc-cycle","anti-ai-narc-cycle-oriental","anti-ai-electronic-mirror","anti-ai-distance","anti-ai-glance"],
@@ -730,13 +735,12 @@ kids:["anti-ai-animals","anti-ai-count-to-10","anti-ai-abc","anti-bullying-app",
 sports:["anti-ai-big-tennis","anti-ai-darts","anti-ai-archery","anti-ai-table-tennis-3d","anti-ai-qwen-academy-cyborg-athlete-mobile","anti-ai-handball-3d","anti-ai-basketball-3d-perimeter","anti-aI-biathlon","anti-ai-waterpolo","anti-aI-bowling","anti-ai-fishing-5","anti-ai-velogonka","anti-ai-backstroke","anti-ii-swim-100","anti-ai-skates-250","anti-aI-soccer-penalty-shootout","anti-ai-kayak-250","anti-ai-horse-racing-240","anti-ai-hockey-bullets","anti-ai-table-hockey","anti-ai-ski-trail-300"],
 tools:["ancf-hue-main","text-converter-pro","photo-converter-pro","photo-editor-text","anti-aI-photo-editor-photo-on-photo","df-generator-ru","anti-ai-video-frame-capturer","anti-ai-video-cutter","anti-ai-barcode","anti-ai-passwords","anti-ai-sms-shield","anti-ai-battery-shield","anti-ai-level","Anti-AI-Light","anti-ai-distance","Anti-AI-Navigator-Straight-","anti-ai-cosmos","anti-ai-auto","anti-ai-glance"],
 education:["anti-ai-challenge","ai-core-autonomy","a-young-operator-of-an-unmanned-aerial-vehicle","lesson-1-for-a-professional-uav-operator","-Anti-AI-Qwen-UAV-Simulator-Lesson-1-Target-","anti-ai-qwen-uav-simulator-lesson-2","anti-ai-qwen-uav-simulator-lesson-3","anti-ai-qwen-uav-simulator-lesson-4","anti-ai-qwen-uav-simulator-lesson-5","anti-ai-qwen-uav-simulator-lesson-6","anti-ai-qwen-uav-simulator-lesson-7","anti-ai-qwen-uav-simulator-lesson-8","anti-ai-qwen-uav-simulator-lesson-9","anti-ai-qwen-uav-simulator-lesson-10","anti-ai-qwen-uav-simulator-lesson-11","anti-ai-qwen-uav-simulator-lesson-12-","anti-ai-qwen-uav-simulator-lesson-13","anti-ai-qwen-uav-simulator-lesson--14-","anti-ai-qwen-uav-simulator-lesson-15","-Anti-AI-Qwen-UAV-Simulator-Lesson-1-Target--agronom","anti-ai-qwen-uav-simulator-lesson-17","anti-ai-qwen-uav-simulator-lesson-18","anti-ai-qwen-uav-simulator-lesson-19","anti-ai-qwen-uav-simulator-lesson-20","anti-ai-qwen-uav-simulator-lesson-21","anti-ai-qwen-uav-simulator-lesson-22","anti-ai-qwen-uav-simulator-lesson-23","anti-ai-qwen-uav-simulator-lesson-24","anti-ai-qwen-uav-simulator-lesson-25","anti-ai-qwen-academy-prompt-engineer-","anti-ai-qwen-academy-ai-product-manager-","Anti-AI-Qwen-Academy-AI-Model-Security-Specialist","Anti-AI-Qwen-Academy-AI-Legal-Specialist","-Anti-AI-Qwen-Academy-AI-Ethics-Officer-","anti-ai-qwen-academy-data-curator","anti-ai-qwen-academy-Prompt-Designer-Neuroillustrator","anti-ai-qwen-academy-deepfake-detection","anti-ai-qwen-academy-deep-technical-development-for-ML-engineers","anti-ai-qwen-humor-academy-face-distortion-","-anti-ai-qwen-academy--Deepfake-Detection-Specialist-","anti-ai-qwen-academy-qwen-fact-checker","ai-business-designer-republic-of-cognitive-sovereignty","anti-ai-shield","anti-ai-cyber-hack","anti-ai-qwen-companion","the-republic-of-cognitive-sovereignty","anti-ai-business-integrator","anti-ai-qwen-earn-money"],
-exams:["anti-ai-qwen-academy-geography-ege-2027","anti-ai-qwen-academy-biology-ege-2027","anti-ai-qwen-academy-citizenship-russian","anti-ai-qwen-academy-rki-history-law","anti-ai-qwen-academy-rf-history-law-trainer","anti-ai-qwen-academy-citizenship-rf-trainer","-anti-ai-qwen-academy-russian10-11","anti-ai-qwen-academy-russian5-9","anti-ai-qwen-academy-russian1-4","anti-ai-qwen-academy-russian-grade11-2026","anti-ai-qwen-academy-russian-grade10-2026","anti-ai-qwen-academy-russian-grade9-2026-","anti-ai-qwen-academy-russian-grade8-2026","anti-ai-qwen-academy-russian-grade7-2026","anti-ai-qwen-academy-russian-grade6-2026","anti-ai-qwen-academy-russian-grade5-2026","anti-ai-qwen-academy-russian-grade4-2026","anti-ai-qwen-academy-russian-grade3-2026","anti-ai-qwen-academy-russian-grade2-2026","anti-ai-qwen-academy-russian-grade1-2026","anti-ai-qwen-chemistry-gve9-2027","anti-ai-qwen-physics-gve9-2027","anti-ai-qwen-social-gve9-2027","anti-ai-qwen-math-gve-9-2027","anti-ai-qwen-literature-gve-9-2027","anti-ai-qwen-history-gve9-2027","anti-ai-qwen-academy-informatika-gve-9-2027","anti-ai-qwen-academy-inostrannye-yazyki-gve-9-2027","anti-ai-qwen-academy-russkiy-gve-9-2027","anti-ai-itogovoe-sobesedovanie-2027-russkiy-9-klass","anti-ai-qwen-academy-geography-gve-9-2027","anti-ai-qwen-academy-biology-gve9-2027","anti-aI-qwen-academy-english-ege-2026-full-trainer","anti-ai-qwen-academy-full-trainer-ege-2026-german-language","anti-ai-Qwen-academy-full-spanish-ege-2026-trainer","anti-ai-qwen-academy-full-french-ege-2026-trainer","anti-ai-Qwen-academy-full-social-studies-ege-2026-trainer","anti-ai-Qwen-academy-full-history-ege-2026-trainer","anti-ai-Qwen-academy-full-computer-science-ege-2026-trainer","anti-ai-qwen-academy-ege-geography-2027","anti-ai-qwen-academy-chemistry-ege-2026","anti-ai-qwen-academy-russian-ege-2026","anti-ai-qwen-academy-physics-ege-2026","anti-ii-qwen-academy-ege-literature-2026","anti-ii-qwen-academy-ege-bio-2026","anti-ii-qwen-academy-ege-math-2026","anti-ai-kven-academy-ege-2026-chinese"]
+exams:["anti-ai-qwen-academy-chemistry-ege-2027","anti-ai-qwen-academy-french-ege-2027","anti-ai-qwen-academy-physics-ege-2027","anti-ai-qwen-academy-german-ege-2027","anti-ai-qwen-academy-chinese-ege-2027","anti-ai-qwen-academy-spanish-ege-2027","anti-ai-qwen-informatics-ege-2027","anti-ai-qwen-academy-math-ege-2027","anti-ai-qwen-academy-english-ege-2027","anti-ai-qwen-academy-russian-ege-2027","anti-ai-qwen-academy-literature-ege-2027","anti-ai-qwen-academy-history-ege-2027","anti-ai-qwen-academy-geography-ege-2027","anti-ai-qwen-academy-biology-ege-2027","anti-ai-qwen-academy-citizenship-russian","anti-ai-qwen-academy-rki-history-law","anti-ai-qwen-academy-rf-history-law-trainer","anti-ai-qwen-academy-citizenship-rf-trainer","-anti-ai-qwen-academy-russian10-11","anti-ai-qwen-academy-russian5-9","anti-ai-qwen-academy-russian1-4","anti-ai-qwen-academy-russian-grade11-2026","anti-ai-qwen-academy-russian-grade10-2026","anti-ai-qwen-academy-russian-grade9-2026-","anti-ai-qwen-academy-russian-grade8-2026","anti-ai-qwen-academy-russian-grade7-2026","anti-ai-qwen-academy-russian-grade6-2026","anti-ai-qwen-academy-russian-grade5-2026","anti-ai-qwen-academy-russian-grade4-2026","anti-ai-qwen-academy-russian-grade3-2026","anti-ai-qwen-academy-russian-grade2-2026","anti-ai-qwen-academy-russian-grade1-2026","anti-ai-qwen-chemistry-gve9-2027","anti-ai-qwen-physics-gve9-2027","anti-ai-qwen-social-gve9-2027","anti-ai-qwen-math-gve-9-2027","anti-ai-qwen-literature-gve-9-2027","anti-ai-qwen-history-gve9-2027","anti-ai-qwen-academy-informatika-gve-9-2027","anti-ai-qwen-academy-inostrannye-yazyki-gve-9-2027","anti-ai-qwen-academy-russkiy-gve-9-2027","anti-ai-itogovoe-sobesedovanie-2027-russkiy-9-klass","anti-ai-qwen-academy-geography-gve-9-2027","anti-ai-qwen-academy-biology-gve9-2027","anti-aI-qwen-academy-english-ege-2026-full-trainer","anti-ai-qwen-academy-full-trainer-ege-2026-german-language","anti-ai-Qwen-academy-full-spanish-ege-2026-trainer","anti-ai-qwen-academy-full-french-ege-2026-trainer","anti-ai-Qwen-academy-full-social-studies-ege-2026-trainer","anti-ai-Qwen-academy-full-history-ege-2026-trainer","anti-ai-Qwen-academy-full-computer-science-ege-2026-trainer","anti-ai-qwen-academy-ege-geography-2027","anti-ai-qwen-academy-chemistry-ege-2026","anti-ai-qwen-academy-russian-ege-2026","anti-ai-qwen-academy-physics-ege-2026","anti-ii-qwen-academy-ege-literature-2026","anti-ii-qwen-academy-ege-bio-2026","anti-ii-qwen-academy-ege-math-2026","anti-ai-kven-academy-ege-2026-chinese"]
 };
 const baseSlugToSections=new Map();
 for(const [sid,slugs] of Object.entries(sectionSlugMap)){
 slugs.forEach(slug=>{ if(!baseSlugToSections.has(slug)) baseSlugToSections.set(slug,new Set()); baseSlugToSections.get(slug).add(sid); });
 }
-
 /* ═══════════ УТИЛИТЫ / I18N ═══════════ */
 const $=id=>document.getElementById(id);
 const reduceMotion=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -765,7 +769,6 @@ const STOP_WORDS=new Set(['где','находится','находиться','
 function tokenize(q){return String(q||'').toLowerCase().split(/\s+/).map(w=>w.replace(/[?!.,:;«»""'()]/g,'')).filter(w=>w&&w.length>1&&!STOP_WORDS.has(w))}
 function variants(w){const v=[w];if(w.length>=5&&/[аяыиеуь]$/.test(w))v.push(w.slice(0,-1));return v}
 function highlightText(text,words){if(!words||!words.length)return escapeHtml(text);const lower=text.toLowerCase(),ranges=[];for(const w of words){if(w.length<2)continue;let i=0;while((i=lower.indexOf(w,i))!==-1){ranges.push([i,i+w.length]);i+=w.length}}if(!ranges.length)return escapeHtml(text);ranges.sort((a,b)=>a[0]-b[0]);const merged=[];for(const r of ranges){const last=merged[merged.length-1];if(last&&r[0]<=last[1])last[1]=Math.max(last[1],r[1]);else merged.push([...r])}let out='',pos=0;for(const [s,e] of merged){out+=escapeHtml(text.slice(pos,s))+'<mark>'+escapeHtml(text.slice(s,e))+'</mark>';pos=e}return out+escapeHtml(text.slice(pos))}
-
 /* ═══════════ СОСТОЯНИЕ КАТАЛОГА ═══════════ */
 let userAdded=[],userEdits={},userDeleted=new Set(),userSections={};
 try{const a=JSON.parse(safeGet('anti_ai_added_v1')||'[]');if(Array.isArray(a))userAdded=a.filter(p=>Array.isArray(p)&&typeof p[0]==='string')}catch{}
@@ -797,7 +800,6 @@ function snapshot(){return JSON.stringify({a:userAdded,e:userEdits,d:[...userDel
 function restoreSnapshot(s){try{const o=JSON.parse(s);userAdded=o.a||[];userEdits=o.e||{};userDeleted=new Set(o.d||[]);userSections=o.s||{};persistCatalog();buildCatalog();refreshAll(true)}catch{}}
 buildCatalog();
 try{const stored=JSON.parse(safeGet('anti_ai_favs')||'[]');const valid=new Set(CATALOG.map(p=>p[0]));if(Array.isArray(stored))favorites=new Set(stored.filter(s=>valid.has(s)))}catch{}
-
 /* ═══════════ ТОСТ / ИЗБРАННОЕ ═══════════ */
 let toastTimer=null;
 function showToast(msg,type='ok',action=null){const t=$('toast');if(!t)return;clearTimeout(toastTimer);t.className='toast show '+type;t.innerHTML=`<span>${escapeHtml(msg)}</span>`;if(action){const b=document.createElement('button');b.type='button';b.textContent=action.label;b.onclick=()=>{clearTimeout(toastTimer);t.classList.remove('show');action.fn()};t.appendChild(b)}toastTimer=setTimeout(()=>t.classList.remove('show'),action?6500:4200)}
@@ -805,7 +807,6 @@ const STAR_SVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9
 function persistFavs(){safeSet('anti_ai_favs',JSON.stringify([...favorites]))}
 function toggleFav(slug){const was=favorites.has(slug);if(was)favorites.delete(slug);else favorites.add(slug);persistFavs();document.querySelectorAll('[data-fav]').forEach(b=>{if(b.dataset.fav!==slug)return;b.classList.toggle('on',!was);b.setAttribute('aria-pressed',String(!was));b.setAttribute('aria-label',tr()[!was?'favRemove':'favAdd'])});const badge=$('favCountBadge');if(badge)badge.textContent=countLabel(favorites.size);showToast(was?tr().removed:tr().added,'ok',was?{label:tr().undo,fn:()=>toggleFav(slug)}:null);if(currentView==='projects'&&currentCollectionId==='favorites'){renderCollection(true);const g=$('projectsGrid');if(g&&g.children.length)g.focus({preventScroll:true})}}
 document.addEventListener('click',e=>{const f=e.target.closest('[data-fav]');if(f){toggleFav(f.dataset.fav);return}const ed=e.target.closest('[data-edit]');if(ed){location.hash='#manage';setTimeout(()=>openForm(ed.dataset.edit),60);return}});
-
 /* ═══════════ КАРТОЧКИ / РАЗДЕЛЫ ═══════════ */
 function buildProjectCard(p,idx,opts={}){
 const card=document.createElement('article');
@@ -849,7 +850,6 @@ $('favEmpty').hidden=!(isFav&&list.length===0);
 if(!keepScroll)window.scrollTo({top:0,behavior:reduceMotion?'auto':'smooth'});
 }
 $('sortSelect').addEventListener('change',e=>{sortMode=e.target.value;renderCollection(true)});
-
 /* ═══════════ ПОИСК / РОУТИНГ ═══════════ */
 function searchProjects(words){if(!words.length)return[];const scored=[];for(const item of SEARCH_INDEX){let score=0,ok=true;for(const w of words){const vs=variants(w),hitT=vs.some(v=>item.title.includes(v)),hitH=vs.some(v=>item.hay.includes(v));if(!hitH){ok=false;break}score+=hitT?3:1;if(item.title.startsWith(w))score+=2}if(ok)scored.push({p:item.p,score})}return scored.sort((a,b)=>b.score-a.score).map(x=>x.p)}
 function renderSearch(q,keepScroll=false){
@@ -879,7 +879,6 @@ else if((m=h.match(/^#search\/(.+)$/))){let q='';try{q=decodeURIComponent(m[1]).
 else{leave();showSections(keepScroll)}
 }
 window.addEventListener('hashchange',()=>handleRoute(false));
-
 /* ═══════════ МЕНЕДЖЕР КАТАЛОГА ═══════════ */
 function auditCatalog(){
 const issues=[],seen=new Set(),dup=new Set();
@@ -1030,10 +1029,8 @@ function catalogExportObject(){return{target:CATALOG_TARGET,count:CATALOG.length
 function derivedSectionMap(){const m={};sections.forEach(s=>m[s.id]=[]);for(const p of CATALOG)for(const id of getSectionsForProject(p[0]))if(m[id])m[id].push(p[0]);return m}
 $('mExport').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(catalogExportObject(),null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`anti-ai-catalog-${CATALOG.length}.json`;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},400);showToast(currentLang==='ru'?'⬇ JSON выгружен':'⬇ JSON exported')});
 $('mCopyJs').addEventListener('click',()=>{const js=`const rawProjects = ${JSON.stringify(CATALOG,null,1)};
-
 const sectionSlugMap = ${JSON.stringify(derivedSectionMap(),null,1)};`;copyText(js).then(()=>showToast(tr().copied+' JS ('+CATALOG.length+')')).catch(()=>showToast(tr().copyFail,'err'))});
 $('mReset').addEventListener('click',()=>{const snap=snapshot();userAdded=[];userEdits={};userDeleted=new Set();userSections={};persistCatalog();buildCatalog();refreshAll(true);showToast(currentLang==='ru'?'Изменения сброшены':'Changes reset','ok',{label:tr().undo,fn:()=>restoreSnapshot(snap)})});
-
 /* ═══════════ СТАТИСТИКА / ЯЗЫК ═══════════ */
 function updateStats(){
 const n=CATALOG.length,left=Math.max(0,CATALOG_TARGET-n),pct=Math.min(100,n/CATALOG_TARGET*100);
@@ -1055,7 +1052,7 @@ $('chatTitleText').textContent=t.chatTitle;$('chatHintText').textContent=t.hint;
 $('globalSearch').placeholder=t.searchPh;$('chatInput').placeholder=t.chatPh;
 $('langRu').className=currentLang==='ru'?'active-lang':'';$('langEn').className=currentLang==='en'?'active-lang':'';
 document.documentElement.lang=currentLang;
-document.title=currentLang==='ru'?'Anti-AI Shield | 219 офлайн-проектов и цифровой защиты':'Anti-AI Shield | 219 Offline Projects & Digital Protection';
+document.title=currentLang==='ru'?'Anti-AI Shield | 231 офлайн-проект и цифровая защита':'Anti-AI Shield | 231 Offline Projects & Digital Protection';
 $('chatbotToggle').setAttribute('aria-label',currentLang==='ru'?'Открыть чат':'Open chat');
 $('chatbotClose').setAttribute('aria-label',currentLang==='ru'?'Закрыть чат':'Close chat');
 $('chatHintClose').setAttribute('aria-label',currentLang==='ru'?'Закрыть подсказку':'Dismiss hint');
@@ -1076,7 +1073,6 @@ function updateNetPill(){const on=navigator.onLine;$('netPill').classList.toggle
 window.addEventListener('online',updateNetPill);window.addEventListener('offline',updateNetPill);
 window.addEventListener('scroll',()=>$('topbar').classList.toggle('scrolled',window.scrollY>10),{passive:true});
 if(matchMedia('(pointer:fine)').matches&&!reduceMotion){document.addEventListener('pointermove',e=>{const card=e.target.closest('.project-card,.section-card');if(!card)return;const r=card.getBoundingClientRect();card.style.setProperty('--mx',(e.clientX-r.left)+'px');card.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true})}
-
 /* ═══════════ QR ОФЛАЙН ═══════════ */
 function renderOfflineQR(canvas,text){try{
 const EXP=new Uint8Array(512),LOG=new Uint8Array(256);let gx=1;
@@ -1101,7 +1097,6 @@ const score=()=>{let s=0;const line=arr=>{let run=1;for(let i=1;i<=arr.length;i+
 let best=0,bestS=Infinity;for(let k=0;k<8;k++){applyMask(k);const s=score();if(s<bestS){bestS=s;best=k}applyMask(k)}applyMask(best);drawFormat(best);
 const q=4,scale=8,dim=(SIZE+q*2)*scale;canvas.width=dim;canvas.height=dim;const ctx=canvas.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,dim,dim);ctx.fillStyle='#0a0c0f';for(let r=0;r<SIZE;r++)for(let c=0;c<SIZE;c++)if(m[r][c])ctx.fillRect((c+q)*scale,(r+q)*scale,scale,scale);return true}catch{return false}}
 function setupQR(){const canvas=$('qrCanvas');if(!canvas)return;if(!renderOfflineQR(canvas,SITE_URL)){const fb=document.createElement('div');fb.textContent='🔗';fb.style.cssText='font-size:56px;line-height:90px;width:90px;height:90px;background:#fff;border-radius:10px;color:#0a0c0f;text-align:center';canvas.replaceWith(fb)}const area=$('qrClickArea');const doCopy=()=>copyText(SITE_URL).then(()=>showToast(tr().copyOk+SITE_URL)).catch(()=>showToast(tr().copyFail,'err'));area.addEventListener('click',doCopy);area.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();doCopy()}})}
-
 /* ═══════════ ЧАТ ═══════════ */
 const chatbotToggle=$('chatbotToggle'),chatbotWindow=$('chatbotWindow'),chatbotClose=$('chatbotClose'),chatInput=$('chatInput'),chatSend=$('chatSend'),chatMessages=$('chatMessages'),quickTags=$('quickTags'),chatHint=$('chatHint');
 let chatTrapPrevFocus=null;
@@ -1124,7 +1119,7 @@ function getBotResponse(input){
 const lang=currentLang;
 if(/^(привет|здравствуй|hi|hello|hey)\b/i.test(input))return lang==='ru'?`Приветствую! ${CATALOG.length} проектов, цель ${CATALOG_TARGET}. Команды: <i>«каталог»</i>, <i>«избранное»</i>, <i>«поиск …»</i>.`:`Greetings! ${CATALOG.length} projects, target ${CATALOG_TARGET}. Commands: <i>“catalog”</i>, <i>“favorites”</i>, <i>“search …”</i>.`;
 if(/поддерж|донат|support|donate/i.test(input))return lang==='ru'?"Проекты бесплатны. Поддержать: <b>8-920-227-56-76</b> (СБП).":"Projects are free. Support: <b>8-920-227-56-76</b>.";
-if(/каталог|catalog|219|manage|управлен/i.test(input)){location.hash='#manage';const left=Math.max(0,CATALOG_TARGET-CATALOG.length);return lang==='ru'?`🗂️ Каталог: <b>${CATALOG.length}/${CATALOG_TARGET}</b>. Осталось ${left}.`:`🗂️ Catalog: <b>${CATALOG.length}/${CATALOG_TARGET}</b>. ${left} left.`}
+if(/каталог|catalog|231|manage|управлен/i.test(input)){location.hash='#manage';const left=Math.max(0,CATALOG_TARGET-CATALOG.length);return lang==='ru'?`🗂️ Каталог: <b>${CATALOG.length}/${CATALOG_TARGET}</b>. Осталось ${left}.`:`🗂️ Catalog: <b>${CATALOG.length}/${CATALOG_TARGET}</b>. ${left} left.`}
 if(/избранн|favorite|starred/i.test(input)){location.hash='#favorites';return lang==='ru'?`⭐ Избранное (${favorites.size}).`:`⭐ Favorites (${favorites.size}).`}
 const sc=input.match(/^(?:поиск|search)\s+(.+)$/i);if(sc){const q=sc[1].trim();$('globalSearch').value=q;runSearch(q);return lang==='ru'?`🔎 Поиск: <b>${escapeHtml(q)}</b>.`:`🔎 Search: <b>${escapeHtml(q)}</b>.`}
 if(/^раздел|^секци|^sect|^домой|^home/i.test(input)){location.hash='#/';return lang==='ru'?'✅ Все разделы.':'✅ All sections.'}
@@ -1146,7 +1141,6 @@ const matched=cleanInput&&sections.find(s=>{const st=`${s.titleRu} ${s.titleEn} 
 if(matched)return sectionCardHtml(matched);
 return (lang==='ru'?'Не нашёл. Откройте раздел или менеджер каталога:<br>':'Not found. Open a section or the catalog manager:<br>')+['games','exams','health','tools'].map(id=>sections.find(s=>s.id===id)).filter(Boolean).map(sectionButtonHtml).join('')+`<button class="proj-link" data-open-section="$manage">🗂️ ${CATALOG.length}/${CATALOG_TARGET}</button>`;
 }
-
 /* ═══════════ КЛАВИАТУРА / СТАРТ ═══════════ */
 document.addEventListener('keydown',e=>{const t=e.target,typing=t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable);if(e.key==='Escape'){if(chatbotWindow.classList.contains('active')){closeChat();return}if($('globalSearch').value){$('globalSearch').value='';clearTimeout(searchTimer);exitSearch()}return}if(e.key==='/'&&!typing){e.preventDefault();$('globalSearch').focus()}});
 window.addEventListener('DOMContentLoaded',()=>{
